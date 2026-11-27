@@ -1,0 +1,1 @@
+Lecture notes, exercises, and final project for 517432 Natural Language Processing (Silpakorn University). Python notebooks covering text preprocessing, EDA, language modelling, word representation, and ML/DL for Thai and English text using NLTK, PyThaiNLP, and scikit-learn.
